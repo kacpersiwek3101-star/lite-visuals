@@ -1,0 +1,4 @@
+{ "schemaVersion": 1, "id": "litevisuals", "version": "1.0.0", "name": "Lite Visuals",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.visuals.LiteVisuals"] },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*", "fabricloader": ">=0.18.1" } }
